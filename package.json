@@ -24,7 +24,7 @@
 		"fix:knip": "knip --fix --no-progress --workspace ."
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.2",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@astrojs/sitemap": "^3.2.1",
 		"@astrojs/vue": "^7.0.0",
 		"@iconify-json/noto": "^1.2.3",
