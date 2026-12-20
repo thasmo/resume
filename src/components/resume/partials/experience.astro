@@ -17,9 +17,7 @@ const d = useDate(locale);
 	<Heading level={3} size={5} class="group flex flex-row gap-0.5rem items-center">
 		<Link
 			url={experience.url}
-			text={`${experience.name}${experience.name === 'Fredmansky'
-				? '😜'
-				: ''}`}
+			text={experience.name}
 			external
 		/>
 	</Heading>
