@@ -16,6 +16,7 @@ verifyDepsBeforeRun: install
 optimisticRepeatInstall: true
 
 overrides:
+  oxfmt@0.35.0>tinypool: ^2.1.2
   vite@*: npm:@voidzero-dev/vite-plus-core@8.4.5000
 
 allowBuilds:
